@@ -4,19 +4,19 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 
 | Rank | Score | Title | Format | Pillar | Extends Doc Idea | Sources | Intensity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | **98.4** | [The Practitioner Reality of The Reality Gap: Vendor Promises vs Practitioner Daily Grind](#idea-1) | Pain mirror | The Frankenstack Reckoning | A spreadsheet, a Google tab and a prayer | 100 | 1.97/5 |
+| 1 | **98.5** | [The Practitioner Reality of The Reality Gap: Vendor Promises vs Practitioner Daily Grind](#idea-1) | Pain mirror | The Frankenstack Reckoning | A spreadsheet, a Google tab and a prayer | 101 | 1.99/5 |
 | 2 | **93.2** | [The Practitioner Reality of Enforcement Is Shifting From Box-Checking to Evidentiary Proof](#idea-2) | Pain mirror | The Frankenstack Reckoning | A spreadsheet, a Google tab and a prayer | 8 | 2.75/5 |
-| 3 | **91.1** | [From 6 Tabs to 1 Query: Solving The Reality Gap: Vendor Promises vs Practitioner Daily Grind](#idea-3) | Product as relief | The Frankenstack Reckoning | Six tabs to one query: before/after | 100 | 1.97/5 |
-| 4 | **87.5** | [One Residential Apartment, 147 Export Trading Firms](#idea-4) | The receipts | The risk hiding in plain sight | One address, 200 companies | 100 | 1.97/5 |
-| 5 | **87.5** | [A Score Is Not a Defense: What Regulators Actually Ask When Front Companies Slip Through](#idea-5) | Headline to what it means for you | A score is not a defense | A score is not a defense | 100 | 1.97/5 |
+| 3 | **91.2** | [From 6 Tabs to 1 Query: Solving The Reality Gap: Vendor Promises vs Practitioner Daily Grind](#idea-3) | Product as relief | The Frankenstack Reckoning | Six tabs to one query: before/after | 101 | 1.99/5 |
+| 4 | **87.6** | [One Residential Apartment, 147 Export Trading Firms](#idea-4) | The receipts | The risk hiding in plain sight | One address, 200 companies | 101 | 1.99/5 |
+| 5 | **87.6** | [A Score Is Not a Defense: What Regulators Actually Ask When Front Companies Slip Through](#idea-5) | Headline to what it means for you | A score is not a defense | A score is not a defense | 101 | 1.99/5 |
 | 6 | **86.2** | [From 6 Tabs to 1 Query: Solving Enforcement Is Shifting From Box-Checking to Evidentiary Proof](#idea-6) | Product as relief | The Frankenstack Reckoning | Six tabs to one query: before/after | 8 | 2.75/5 |
 | 7 | **82.8** | [One Residential Apartment, 147 Export Trading Firms](#idea-7) | The receipts | The risk hiding in plain sight | One address, 200 companies | 8 | 2.75/5 |
 | 8 | **82.8** | [A Score Is Not a Defense: What Regulators Actually Ask When Front Companies Slip Through](#idea-8) | Headline to what it means for you | A score is not a defense | A score is not a defense | 8 | 2.75/5 |
-| 9 | **65.4** | [The Practitioner Reality of A Vendor Risk Score is Not an Audit Defense](#idea-9) | Pain mirror | The Frankenstack Reckoning | A spreadsheet, a Google tab and a prayer | 10 | 2.8/5 |
-| 10 | **60.6** | [The 500-Alert Queue and the Friday 4:45 PM Panic](#idea-10) | Pain mirror | The Frankenstack Reckoning | Spreadsheet with comments full of '??? recheck' | 6 | 2.0/5 |
-| 11 | **60.6** | [From 6 Tabs to 1 Query: Solving A Vendor Risk Score is Not an Audit Defense](#idea-11) | Product as relief | The Frankenstack Reckoning | Six tabs to one query: before/after | 10 | 2.8/5 |
-| 12 | **58.1** | [One Residential Apartment, 147 Export Trading Firms](#idea-12) | The receipts | The risk hiding in plain sight | One address, 200 companies | 10 | 2.8/5 |
-| 13 | **58.1** | [A Score Is Not a Defense: What Regulators Actually Ask When Front Companies Slip Through](#idea-13) | Headline to what it means for you | A score is not a defense | A score is not a defense | 10 | 2.8/5 |
+| 9 | **65.5** | [The Practitioner Reality of A Vendor Risk Score is Not an Audit Defense](#idea-9) | Pain mirror | The Frankenstack Reckoning | A spreadsheet, a Google tab and a prayer | 11 | 2.82/5 |
+| 10 | **60.7** | [From 6 Tabs to 1 Query: Solving A Vendor Risk Score is Not an Audit Defense](#idea-10) | Product as relief | The Frankenstack Reckoning | Six tabs to one query: before/after | 11 | 2.82/5 |
+| 11 | **60.6** | [The 500-Alert Queue and the Friday 4:45 PM Panic](#idea-11) | Pain mirror | The Frankenstack Reckoning | Spreadsheet with comments full of '??? recheck' | 6 | 2.0/5 |
+| 12 | **58.2** | [One Residential Apartment, 147 Export Trading Firms](#idea-12) | The receipts | The risk hiding in plain sight | One address, 200 companies | 11 | 2.82/5 |
+| 13 | **58.2** | [A Score Is Not a Defense: What Regulators Actually Ask When Front Companies Slip Through](#idea-13) | Headline to what it means for you | A score is not a defense | A score is not a defense | 11 | 2.82/5 |
 | 14 | **56.1** | [From 6 Tabs to 1 Query: Solving Alert Fatigue is a Tool Failure, Not an Analyst Failure](#idea-14) | Product as relief | The Frankenstack Reckoning | Six tabs to one query: before/after | 6 | 2.0/5 |
 | 15 | **53.9** | [One Residential Apartment, 147 Export Trading Firms](#idea-15) | The receipts | The risk hiding in plain sight | One address, 200 companies | 6 | 2.0/5 |
 | 16 | **53.9** | [A Score Is Not a Defense: What Regulators Actually Ask When Front Companies Slip Through](#idea-16) | Headline to what it means for you | A score is not a defense | A score is not a defense | 6 | 2.0/5 |
@@ -29,7 +29,7 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 - **Extends Doc Idea:** *A spreadsheet, a Google tab and a prayer*
 - **The Hook:** "What the sales pitch says about The Reality Gap: Vendor Promises vs Practitioner Daily Grind vs what actually lands in your inbox at 8:00 AM on Monday."
 - **Suggested Visual Portrayal:** Two-panel meme or clean typographic contrast card.
-- **Metrics:** Backed by 100 independent sources | Engagement Score: 1421 | Avg Intensity: 1.97/5
+- **Metrics:** Backed by 101 independent sources | Engagement Score: 1421 | Avg Intensity: 1.99/5
 - **Risks:** Low.
 - **Verify Before Use:** Verify tone remains validating rather than cynical.
 
@@ -67,7 +67,7 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 - **Extends Doc Idea:** *Six tabs to one query: before/after*
 - **The Hook:** "The manual workaround for The Reality Gap: Vendor Promises vs Practitioner Daily Grind takes 45 minutes per vendor across disconnected point solutions. Here is the single query that pulls verified registry records in seconds."
 - **Suggested Visual Portrayal:** Before/after UI workflow comparison with clear source documentation attached.
-- **Metrics:** Backed by 100 independent sources | Engagement Score: 1421 | Avg Intensity: 1.97/5
+- **Metrics:** Backed by 101 independent sources | Engagement Score: 1421 | Avg Intensity: 1.99/5
 - **Risks:** Needs cleared Sayari product screenshots.
 - **Verify Before Use:** Confirm with Sayari which product screens (Sayari Graph or Sayari Map) are cleared for public release.
 
@@ -86,7 +86,7 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 - **Extends Doc Idea:** *One address, 200 companies*
 - **The Hook:** "On paper, it's a quiet residential address in Cyprus. In customs trade records, it routed $42M in dual-use microelectronics last quarter."
 - **Suggested Visual Portrayal:** Five-slide carousel teardown: Slide 1 Setup -> Slide 2 The Trap -> Slide 3 The Network Graph -> Slide 4 The Designated UBO -> Slide 5 The Takeaway Rule.
-- **Metrics:** Backed by 100 independent sources | Engagement Score: 1421 | Avg Intensity: 1.97/5
+- **Metrics:** Backed by 101 independent sources | Engagement Score: 1421 | Avg Intensity: 1.99/5
 - **Risks:** Legal sensitivity: naming real addresses or companies requires official DOJ/OFAC public settlement source.
 - **Verify Before Use:** Attach public OFAC settlement notice or BIS enforcement action as citation before naming real entities.
 
@@ -105,7 +105,7 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 - **Extends Doc Idea:** *A score is not a defense*
 - **The Hook:** "When a regulator asks 'How did you clear this transshipment hub?', telling them your automated vendor screening assigned an 88 risk score is not a legal defense."
 - **Suggested Visual Portrayal:** Outcome-first carousel: regulator question on top, risk score trap in middle, defensible evidence record at bottom.
-- **Metrics:** Backed by 100 independent sources | Engagement Score: 1421 | Avg Intensity: 1.97/5
+- **Metrics:** Backed by 101 independent sources | Engagement Score: 1421 | Avg Intensity: 1.99/5
 - **Risks:** Moderate. Explaining enforcement standards must strictly cite published regulatory guidance (e.g. OFAC Framework for Compliance Commitments).
 - **Verify Before Use:** Check OFAC's published penalty guidelines regarding compliance program mitigation factors.
 
@@ -181,7 +181,7 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 - **Extends Doc Idea:** *A spreadsheet, a Google tab and a prayer*
 - **The Hook:** "What the sales pitch says about A Vendor Risk Score is Not an Audit Defense vs what actually lands in your inbox at 8:00 AM on Monday."
 - **Suggested Visual Portrayal:** Two-panel meme or clean typographic contrast card.
-- **Metrics:** Backed by 10 independent sources | Engagement Score: 15 | Avg Intensity: 2.8/5
+- **Metrics:** Backed by 11 independent sources | Engagement Score: 15 | Avg Intensity: 2.82/5
 - **Risks:** Low.
 - **Verify Before Use:** Verify tone remains validating rather than cynical.
 
@@ -196,7 +196,28 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 
 ---
 
-### <a id='idea-10'></a>#10. The 500-Alert Queue and the Friday 4:45 PM Panic
+### <a id='idea-10'></a>#10. From 6 Tabs to 1 Query: Solving A Vendor Risk Score is Not an Audit Defense
+- **Format:** `Product as relief`
+- **Pillar:** The Frankenstack Reckoning
+- **Extends Doc Idea:** *Six tabs to one query: before/after*
+- **The Hook:** "The manual workaround for A Vendor Risk Score is Not an Audit Defense takes 45 minutes per vendor across disconnected point solutions. Here is the single query that pulls verified registry records in seconds."
+- **Suggested Visual Portrayal:** Before/after UI workflow comparison with clear source documentation attached.
+- **Metrics:** Backed by 11 independent sources | Engagement Score: 15 | Avg Intensity: 2.82/5
+- **Risks:** Needs cleared Sayari product screenshots.
+- **Verify Before Use:** Confirm with Sayari which product screens (Sayari Graph or Sayari Map) are cleared for public release.
+
+**Evidence & Sourced Public Reaction:**
+  - [https://www.reddit.com/r/AMLCompliance/comments/1xsn231/which_compliance_certificate_i_should_go_next/](https://www.reddit.com/r/AMLCompliance/comments/1xsn231/which_compliance_certificate_i_should_go_next/) (2026-11-10, 3 upvotes, 4 comments): *"WHICH COMPLIANCE CERTIFICATE I SHOULD GO NEXT?. Hello Guys
+    
+      I am really struggling here. I am now a Certified Fraud Examiner, have earned CISI Level 3, and also have an I..."*
+  - [https://www.reddit.com/r/FinancialCareers/comments/11i8hdn/comment/jc6fdyn/](https://www.reddit.com/r/FinancialCareers/comments/11i8hdn/comment/jc6fdyn/) (2023-03-14, 3 upvotes, 0 comments): *"Non-routine are things like regulatory inspections, routine regulatory enquiries, speaking to business heads on new plans, conducting training and the list goes on."*
+  - [https://www.reddit.com/r/AMLCompliance/comments/1sgt6h8/comment/oflbi2c/](https://www.reddit.com/r/AMLCompliance/comments/1sgt6h8/comment/oflbi2c/) (2026-04-11, 1 upvotes, 0 comments): *"Even more interesting is regulators (FRB, OCC, NYDFS) couldn’t care less entire society is rather apathetic to it, how many consumers demand their bank has better controls for TM, ..."*
+  - [https://www.complianceweek.com/accounting-auditing/uk-regulator-warns-audit-firms-over-independence-risks-of-hyping-ai-insights-to-clients/](https://www.complianceweek.com/accounting-auditing/uk-regulator-warns-audit-firms-over-independence-risks-of-hyping-ai-insights-to-clients/) (Thu, 19 No, 0 upvotes, 0 comments): *"The Financial Reporting Council has warned audit firms not to overhype their use of AI and leading tech to sell additional services to clients. The..."*
+  - [https://www.complianceweek.com/events/eci-compliance-week-tprm-2026-building-a-defensible-human-rights-program/](https://www.complianceweek.com/events/eci-compliance-week-tprm-2026-building-a-defensible-human-rights-program/) (Thu, 19 No, 0 upvotes, 0 comments): *"When it comes to human rights compliance, “doing a little due diligence is kind of over.” The post ECI Compliance Week TPRM 2026: Building a..."*
+
+---
+
+### <a id='idea-11'></a>#11. The 500-Alert Queue and the Friday 4:45 PM Panic
 - **Format:** `Pain mirror`
 - **Pillar:** The Frankenstack Reckoning
 - **Extends Doc Idea:** *Spreadsheet with comments full of '??? recheck'*
@@ -215,34 +236,13 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 
 ---
 
-### <a id='idea-11'></a>#11. From 6 Tabs to 1 Query: Solving A Vendor Risk Score is Not an Audit Defense
-- **Format:** `Product as relief`
-- **Pillar:** The Frankenstack Reckoning
-- **Extends Doc Idea:** *Six tabs to one query: before/after*
-- **The Hook:** "The manual workaround for A Vendor Risk Score is Not an Audit Defense takes 45 minutes per vendor across disconnected point solutions. Here is the single query that pulls verified registry records in seconds."
-- **Suggested Visual Portrayal:** Before/after UI workflow comparison with clear source documentation attached.
-- **Metrics:** Backed by 10 independent sources | Engagement Score: 15 | Avg Intensity: 2.8/5
-- **Risks:** Needs cleared Sayari product screenshots.
-- **Verify Before Use:** Confirm with Sayari which product screens (Sayari Graph or Sayari Map) are cleared for public release.
-
-**Evidence & Sourced Public Reaction:**
-  - [https://www.reddit.com/r/AMLCompliance/comments/1xsn231/which_compliance_certificate_i_should_go_next/](https://www.reddit.com/r/AMLCompliance/comments/1xsn231/which_compliance_certificate_i_should_go_next/) (2026-11-10, 3 upvotes, 4 comments): *"WHICH COMPLIANCE CERTIFICATE I SHOULD GO NEXT?. Hello Guys
-    
-      I am really struggling here. I am now a Certified Fraud Examiner, have earned CISI Level 3, and also have an I..."*
-  - [https://www.reddit.com/r/FinancialCareers/comments/11i8hdn/comment/jc6fdyn/](https://www.reddit.com/r/FinancialCareers/comments/11i8hdn/comment/jc6fdyn/) (2023-03-14, 3 upvotes, 0 comments): *"Non-routine are things like regulatory inspections, routine regulatory enquiries, speaking to business heads on new plans, conducting training and the list goes on."*
-  - [https://www.reddit.com/r/AMLCompliance/comments/1sgt6h8/comment/oflbi2c/](https://www.reddit.com/r/AMLCompliance/comments/1sgt6h8/comment/oflbi2c/) (2026-04-11, 1 upvotes, 0 comments): *"Even more interesting is regulators (FRB, OCC, NYDFS) couldn’t care less entire society is rather apathetic to it, how many consumers demand their bank has better controls for TM, ..."*
-  - [https://www.complianceweek.com/accounting-auditing/uk-regulator-warns-audit-firms-over-independence-risks-of-hyping-ai-insights-to-clients/](https://www.complianceweek.com/accounting-auditing/uk-regulator-warns-audit-firms-over-independence-risks-of-hyping-ai-insights-to-clients/) (Thu, 19 No, 0 upvotes, 0 comments): *"The Financial Reporting Council has warned audit firms not to overhype their use of AI and leading tech to sell additional services to clients. The..."*
-  - [https://www.complianceweek.com/events/eci-compliance-week-tprm-2026-building-a-defensible-human-rights-program/](https://www.complianceweek.com/events/eci-compliance-week-tprm-2026-building-a-defensible-human-rights-program/) (Thu, 19 No, 0 upvotes, 0 comments): *"When it comes to human rights compliance, “doing a little due diligence is kind of over.” The post ECI Compliance Week TPRM 2026: Building a..."*
-
----
-
 ### <a id='idea-12'></a>#12. One Residential Apartment, 147 Export Trading Firms
 - **Format:** `The receipts`
 - **Pillar:** The risk hiding in plain sight
 - **Extends Doc Idea:** *One address, 200 companies*
 - **The Hook:** "On paper, it's a quiet residential address in Cyprus. In customs trade records, it routed $42M in dual-use microelectronics last quarter."
 - **Suggested Visual Portrayal:** Five-slide carousel teardown: Slide 1 Setup -> Slide 2 The Trap -> Slide 3 The Network Graph -> Slide 4 The Designated UBO -> Slide 5 The Takeaway Rule.
-- **Metrics:** Backed by 10 independent sources | Engagement Score: 15 | Avg Intensity: 2.8/5
+- **Metrics:** Backed by 11 independent sources | Engagement Score: 15 | Avg Intensity: 2.82/5
 - **Risks:** Legal sensitivity: naming real addresses or companies requires official DOJ/OFAC public settlement source.
 - **Verify Before Use:** Attach public OFAC settlement notice or BIS enforcement action as citation before naming real entities.
 
@@ -263,7 +263,7 @@ Every idea below is mapped to Sayari's 4 core formats, backed by multiple public
 - **Extends Doc Idea:** *A score is not a defense*
 - **The Hook:** "When a regulator asks 'How did you clear this transshipment hub?', telling them your automated vendor screening assigned an 88 risk score is not a legal defense."
 - **Suggested Visual Portrayal:** Outcome-first carousel: regulator question on top, risk score trap in middle, defensible evidence record at bottom.
-- **Metrics:** Backed by 10 independent sources | Engagement Score: 15 | Avg Intensity: 2.8/5
+- **Metrics:** Backed by 11 independent sources | Engagement Score: 15 | Avg Intensity: 2.82/5
 - **Risks:** Moderate. Explaining enforcement standards must strictly cite published regulatory guidance (e.g. OFAC Framework for Compliance Commitments).
 - **Verify Before Use:** Check OFAC's published penalty guidelines regarding compliance program mitigation factors.
 
